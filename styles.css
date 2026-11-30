@@ -30,6 +30,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--paper);outline-offs
 .hero-quote{max-width:570px;font-size:clamp(20px,1.9vw,26px);font-weight:400;line-height:1.45;margin:8px auto 0;text-wrap:balance;color:var(--champagne)}
 html[data-font-metrics=legacy] .audience-section h2,html[data-font-metrics=legacy] .closing-quote p,html[data-font-metrics=legacy] .closing-signature{position:relative;top:-1.283em}
 .hero-event{font-size:24px;line-height:1.35;font-weight:400;margin:23px 0 0}
+.hero-program{display:inline-flex;align-items:center;min-height:44px;color:inherit;font:inherit;font-size:clamp(18px,4vw,24px);line-height:1.35;text-underline-offset:.2em}
 .invitation-footer{padding:18px var(--gutter) 27px;text-align:center;position:relative;z-index:2}
 .open-invitation{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;width:min(100%,620px);min-height:90px;margin:auto;padding:16px 25px;background:var(--paper);color:var(--ink);text-decoration:none;font-size:20px;line-height:1.35;transition:background .18s ease;white-space:normal;text-wrap:balance}
 .scripture-copy{display:block}
